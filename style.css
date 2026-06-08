@@ -1,9 +1,29 @@
 img{
     width: 350px;
 }
+:root{
+    --dark-col:#264653;
+    --very-light-col:#F7F0DE;
+    --light-col:#F4A261;
+    --light-col-2:#E9C46A;
+    --light-col-3:#00C7B0;
+    --med-col:#2A9D8F;
+    --med-col-2:#E76F51;
+}
 body{
     text-align: center;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    color:brown
-    background-color:bisque
+    color:var(--dark-col)
+    background-color:var(--very-light-col)
+    margin: 20px;
+}
+header{
+    background-color:var(--very-light-col)
+    color:var(--light-col)
+    margin: 30px;
+}
+div{
+    border: solid 5px var(--med-col)
+    margin: 80px;
+    padding:20px;
 }
